@@ -9,3 +9,7 @@ Run the rational controls with python3 check_examples.py. They use only the Pyth
 MathLab is the project label and Govind Ramanan is the release contact. OpenAI models contributed substantively to discovery, proof, independent reconstruction, exact computation and writing. No human peer review or experimental validation is asserted.
 
 This release bundles original MathLab prose and checks only, and grants no additional reuse license. Third-party literature is cited, not reproduced. Lean and Mathlib, if used for the supporting replay, are not bundled and retain their respective licenses.
+
+## v0.1.1 supplements
+
+The v0.1.1 addendum gives an independently checked sharp two-component example with three active monomials in dimension three. The original archived note retains its scope.
